@@ -1,288 +1,282 @@
 
-<div align="center">
+<table width="100%">
+<tr>
+<td width="72%" valign="middle">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080B09,50:252E25,100:B89B5E&height=250&section=header&text=KARTHIK%20K%20B&fontSize=55&fontColor=E8DCC2&animation=fadeIn&fontAlignY=35&desc=THE%20PATH%20OF%20DESTINY&descSize=18&descAlignY=58"/>
+<sub>ARTIFICIAL INTELLIGENCE · ENGINEERING · RESEARCH</sub>
 
-<h1>天命 · THE DESTINED ONE</h1>
+<h1>Karthik K B</h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=600&size=22&duration=3000&pause=1000&color=C5A467&center=true&vCenter=true&width=650&lines=Artificial+Intelligence+Developer;Machine+Learning+Explorer;Quantum+Computing+Enthusiast;Software+Engineering;The+Journey+Never+Ends" alt="Animated introduction"/>
+<h3>AI & ML Developer | Software Engineering</h3>
 
-<p><i>Building intelligent systems that learn, optimize and evolve.</i></p>
+<p>Building intelligent systems through machine learning, software engineering and optimization.</p>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3500&pause=1200&color=8BAFFF&width=450&lines=Building+Intelligent+Systems;Exploring+Quantum+Computing;Engineering+Reliable+Software;Learning.+Building.+Evolving." alt="Animated introduction"/>
+
+<br/>
 
 <a href="https://github.com/karthikkb0580-cmd">
-<img src="https://img.shields.io/github/followers/karthikkb0580-cmd?style=for-the-badge&color=B89B5E&labelColor=101510&logo=github&label=Followers"/>
+<img src="https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=8BAFFF" alt="GitHub"/>
+</a>
+<a href="https://www.linkedin.com/in/karthik-k-b-364070328">
+<img src="https://img.shields.io/badge/LinkedIn-161B22?style=flat-square&logo=linkedin&logoColor=8BAFFF" alt="LinkedIn"/>
+</a>
+<a href="mailto:karthikkb0580@gmail.com">
+<img src="https://img.shields.io/badge/Email-161B22?style=flat-square&logo=gmail&logoColor=8BAFFF" alt="Email"/>
+</a>
+<a href="https://www.instagram.com/karthikkb0580">
+<img src="https://img.shields.io/badge/Instagram-161B22?style=flat-square&logo=instagram&logoColor=8BAFFF" alt="Instagram"/>
+</a>
+<a href="https://YOUR_PORTFOLIO_URL">
+<img src="https://img.shields.io/badge/Portfolio-161B22?style=flat-square&logo=googlechrome&logoColor=8BAFFF" alt="Portfolio"/>
 </a>
 
+<br/><br/>
+
+<a href="https://github.com/karthikkb0580-cmd?tab=followers">
+<img src="https://img.shields.io/github/followers/karthikkb0580-cmd?style=flat-square&logo=github&label=Followers&color=3B82F6&labelColor=161B22" alt="Followers"/>
+</a>
 <a href="https://github.com/karthikkb0580-cmd?tab=repositories">
-<img src="https://img.shields.io/github/stars/karthikkb0580-cmd?affiliations=OWNER&style=for-the-badge&color=B89B5E&labelColor=101510&logo=github&label=Stars"/>
+<img src="https://img.shields.io/github/stars/karthikkb0580-cmd?affiliations=OWNER&style=flat-square&logo=github&label=Stars&color=3B82F6&labelColor=161B22" alt="Stars"/>
 </a>
-
-<img src="https://komarev.com/ghpvc/?username=karthikkb0580-cmd&style=for-the-badge&color=B89B5E&label=VISITORS"/>
-
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:101510,50:B89B5E,100:101510&height=2"/>
-
-<h3>第一章 · CHAPTER I</h3>
-
-<h1>道 — The Journey</h1>
-
-</div>
-
-```python
-class DestinedOne:
-    def __init__(self):
-        self.name = "Karthik K B"
-        self.education = "B.Tech Artificial Intelligence & Machine Learning"
-        self.interests = [
-            "Artificial Intelligence",
-            "Machine Learning",
-            "Quantum Computing",
-            "Software Engineering",
-            "Intelligent Systems"
-        ]
-        self.languages = ["Python", "JavaScript", "TypeScript"]
-        self.mission = "Learn. Build. Optimize. Evolve."
-
-    def journey(self):
-        while True:
-            self.learn()
-            self.build()
-            self.improve()
-```
-
-<div align="center">
-
-<i>Every challenge is another step towards mastery.</i>
-
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:101510,50:B89B5E,100:101510&height=2"/>
-
-<h3>第二章 · CHAPTER II</h3>
-
-<h1>战 — Selected Quests</h1>
-
-<h2>QUANTCI</h2>
-
-<img src="https://img.shields.io/badge/FLAGSHIP_PROJECT-B89B5E?style=for-the-badge&labelColor=101510"/>
-
-<p>Intelligent CI test selection powered by machine learning, classical optimization and experimental quantum computing.</p>
-
-<a href="https://github.com/karthikkb0580-cmd/Quant-CI">
-<img width="95%" src="https://github-readme-stats.vercel.app/api/pin/?username=karthikkb0580-cmd&repo=Quant-CI&bg_color=101510&title_color=D6B778&text_color=E8DCC2&icon_color=B89B5E&border_color=625438&border_radius=8"/>
-</a>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/AI-101510?style=for-the-badge&logoColor=B89B5E"/>
-<img src="https://img.shields.io/badge/QUANTUM-101510?style=for-the-badge&logo=qiskit&logoColor=B89B5E"/>
-<img src="https://img.shields.io/badge/CI%2FCD-101510?style=for-the-badge&logo=githubactions&logoColor=B89B5E"/>
-<img src="https://img.shields.io/badge/PYTHON-101510?style=for-the-badge&logo=python&logoColor=B89B5E"/>
-
-<br/><br/>
-
-<table>
-<tr>
-<td width="50%" align="center">
-
-<h3>AI Intelligence Pipeline</h3>
-
-<a href="https://github.com/karthikkb0580-cmd/AI-Intelligence-Pipeline">
-<img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=karthikkb0580-cmd&repo=AI-Intelligence-Pipeline&bg_color=101510&title_color=D6B778&text_color=E8DCC2&icon_color=B89B5E&border_color=625438"/>
-</a>
-
-<p>Scalable intelligence and data engineering.</p>
+<img src="https://komarev.com/ghpvc/?username=karthikkb0580-cmd&style=flat-square&color=3B82F6&label=Profile+Views" alt="Profile views"/>
 
 </td>
-<td width="50%" align="center">
+<td width="28%" align="center" valign="middle">
 
-<h3>My-COSMOS</h3>
-
-<a href="https://github.com/karthikkb0580-cmd/My-COSMOS">
-<img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=karthikkb0580-cmd&repo=My-COSMOS&bg_color=101510&title_color=D6B778&text_color=E8DCC2&icon_color=B89B5E&border_color=625438"/>
+<a href="https://github.com/karthikkb0580-cmd">
+<img src="https://github.com/karthikkb0580-cmd.png?size=460" width="220" alt="Karthik K B"/>
 </a>
 
-<p>Intelligent research exploration.</p>
+<br/><br/>
+
+<sub>AI & ML DEVELOPER</sub>
+
+<br/>
+
+<sub>INDIA</sub>
 
 </td>
 </tr>
+</table>
+
+---
+
+## 01 — About Me
+
+I am a B.Tech Artificial Intelligence and Machine Learning student interested in building intelligent, reliable and practical software systems.
+
+My work focuses on the intersection of applied machine learning, backend engineering, data infrastructure and quantum optimization.
+
+<table width="100%">
 <tr>
-<td width="50%" align="center">
+<td width="33%" valign="top">
 
-<h3>Tone Neuron</h3>
+<h3>Intelligence</h3>
 
-<a href="https://github.com/karthikkb0580-cmd/TONE_NUERON">
-<img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=karthikkb0580-cmd&repo=TONE_NUERON&bg_color=101510&title_color=D6B778&text_color=E8DCC2&icon_color=B89B5E&border_color=625438"/>
-</a>
-
-<p>Exploring intelligent audio applications.</p>
+Applied machine learning, predictive analytics and intelligent applications.
 
 </td>
-<td width="50%" align="center">
+<td width="33%" valign="top">
 
-<h3>Kisan AI</h3>
+<h3>Engineering</h3>
 
-<a href="https://github.com/karthikkb0580-cmd/Kisan-AI">
-<img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=karthikkb0580-cmd&repo=Kisan-AI&bg_color=101510&title_color=D6B778&text_color=E8DCC2&icon_color=B89B5E&border_color=625438"/>
+Backend architecture, scalable data pipelines and full-stack development.
+
+</td>
+<td width="33%" valign="top">
+
+<h3>Research</h3>
+
+Classical optimization, quantum algorithms and experimental computing.
+
+</td>
+</tr>
+</table>
+
+---
+
+## 02 — Popular Repositories
+
+<sub>A DYNAMIC SHOWCASE OF MY GITHUB PROJECTS</sub>
+
+<br/><br/>
+
+<div align="center">
+
+<picture>
+<source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=karthikkb0580-cmd&amp;theme=github-dark&amp;mode=light"/>
+<img width="100%" src="https://www.gitskins.com/api/section/projects?username=karthikkb0580-cmd&amp;theme=github-dark&amp;mode=dark" alt="Dynamic GitHub repository showcase"/>
+</picture>
+
+<br/><br/>
+
+<a href="https://github.com/karthikkb0580-cmd?tab=repositories">
+<img src="https://img.shields.io/badge/Explore_All_Repositories-161B22?style=for-the-badge&logo=github&logoColor=8BAFFF" alt="Explore repositories"/>
 </a>
 
-<p>Artificial intelligence for agriculture.</p>
+</div>
 
+---
+
+## 03 — Technical Expertise
+
+<sub>LANGUAGES · FRAMEWORKS · INFRASTRUCTURE</sub>
+
+<br/><br/>
+
+<table width="100%">
+<tr>
+<td width="28%"><b>Programming Languages</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=python,js,ts,cpp&theme=dark" alt="Programming languages"/>
+</td>
+</tr>
+<tr>
+<td><b>AI & Machine Learning</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" alt="Machine learning"/>
+<br/>
+<img src="https://img.shields.io/badge/LangChain-161B22?style=flat-square&logo=langchain&logoColor=8BAFFF"/>
+<img src="https://img.shields.io/badge/Pandas-161B22?style=flat-square&logo=pandas&logoColor=8BAFFF"/>
+<img src="https://img.shields.io/badge/NumPy-161B22?style=flat-square&logo=numpy&logoColor=8BAFFF"/>
+</td>
+</tr>
+<tr>
+<td><b>Quantum Computing</b></td>
+<td>
+<img src="https://img.shields.io/badge/Qiskit-161B22?style=for-the-badge&logo=qiskit&logoColor=8BAFFF"/>
+<img src="https://img.shields.io/badge/QAOA-161B22?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/OR--Tools-161B22?style=for-the-badge"/>
+</td>
+</tr>
+<tr>
+<td><b>Frontend Engineering</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,html,css&theme=dark" alt="Frontend technologies"/>
+</td>
+</tr>
+<tr>
+<td><b>Backend Engineering</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=fastapi,nodejs,express&theme=dark" alt="Backend technologies"/>
+</td>
+</tr>
+<tr>
+<td><b>Databases & Storage</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=postgres,redis&theme=dark" alt="Databases"/>
+</td>
+</tr>
+<tr>
+<td><b>Infrastructure & DevOps</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,linux&theme=dark" alt="Infrastructure"/>
+</td>
+</tr>
+<tr>
+<td><b>Development Tools</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=vscode,postman,figma&theme=dark" alt="Development tools"/>
 </td>
 </tr>
 </table>
 
 <br/>
 
-<a href="https://github.com/karthikkb0580-cmd?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_ALL_QUESTS-B89B5E?style=for-the-badge&logo=github&logoColor=101510"/>
-</a>
+<div align="center">
 
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:101510,50:B89B5E,100:101510&height=2"/>
-
-<h3>第三章 · CHAPTER III</h3>
-
-<h1>武 — Technical Arsenal</h1>
-
-<h3>Programming Languages</h3>
-
-<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,cpp&theme=dark"/>
-
-<h3>Artificial Intelligence & Machine Learning</h3>
-
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Qiskit-101510?style=for-the-badge&logo=qiskit&logoColor=B89B5E"/>
-<img src="https://img.shields.io/badge/LangChain-101510?style=for-the-badge&logo=langchain&logoColor=B89B5E"/>
-<img src="https://img.shields.io/badge/RAG-101510?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/NLP-101510?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Computer_Vision-101510?style=for-the-badge"/>
-
-<h3>Frontend Engineering</h3>
-
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind,nextjs&theme=dark"/>
-
-<h3>Backend Engineering</h3>
-
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs,express&theme=dark"/>
-
-<h3>Databases & Infrastructure</h3>
-
-<img src="https://skillicons.dev/icons?i=postgres,redis,docker,git,github,linux&theme=dark"/>
-
-<h3>Development Environment</h3>
-
-<img src="https://skillicons.dev/icons?i=vscode,pycharm,postman,windows&theme=dark"/>
-
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:101510,50:B89B5E,100:101510&height=2"/>
-
-<h3>第四章 · CHAPTER IV</h3>
-
-<h1>功 — Chronicle of Progress</h1>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=karthikkb0580-cmd&show_icons=true&include_all_commits=true&bg_color=101510&title_color=D6B778&text_color=E8DCC2&icon_color=B89B5E&border_color=625438&rank_icon=github&border_radius=8"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=karthikkb0580-cmd&layout=compact&bg_color=101510&title_color=D6B778&text_color=E8DCC2&border_color=625438&langs_count=8&border_radius=8"/>
-
-<br/><br/>
-
-<img width="95%" src="https://streak-stats.demolab.com?user=karthikkb0580-cmd&background=101510&border=625438&stroke=B89B5E&ring=B89B5E&fire=E9B76A&currStreakNum=E8DCC2&sideNums=E8DCC2&currStreakLabel=D6B778&sideLabels=D6B778&dates=96998D&border_radius=8"/>
-
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:101510,50:B89B5E,100:101510&height=2"/>
-
-<h3>第五章 · CHAPTER V</h3>
-
-<h1>修 — The Training Grounds</h1>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=karthikkb0580-cmd&bg_color=101510&color=D6B778&line=B89B5E&point=E8DCC2&area=true&area_color=625438&hide_border=false&custom_title=The%20Path%20of%20Progress&radius=8"/>
-
-<br/><br/>
-
-<img width="100%" src="https://www.gitskins.com/api/section/heatmap?username=karthikkb0580-cmd&theme=github-dark&mode=dark" alt="GitHub contribution heatmap"/>
-
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:101510,50:B89B5E,100:101510&height=2"/>
-
-<h3>第六章 · CHAPTER VI</h3>
-
-<h1>志 — The Next Ascension</h1>
+<picture>
+<source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=karthikkb0580-cmd&amp;theme=github-dark&amp;mode=light"/>
+<img width="100%" src="https://www.gitskins.com/api/section/stack?username=karthikkb0580-cmd&amp;theme=github-dark&amp;mode=dark" alt="Dynamic technology overview"/>
+</picture>
 
 </div>
 
-<table>
+---
+
+## 04 — GitHub Analytics
+
+<sub>LIVE DEVELOPMENT METRICS</sub>
+
+<br/><br/>
+
+<div align="center">
+
+<picture>
+<source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=karthikkb0580-cmd&amp;theme=github-dark&amp;mode=light"/>
+<img width="100%" src="https://www.gitskins.com/api/section/stats?username=karthikkb0580-cmd&amp;theme=github-dark&amp;mode=dark" alt="Live GitHub analytics"/>
+</picture>
+
+</div>
+
+---
+
+## 05 — Contribution Activity
+
+<sub>CONSISTENCY · PROGRESS · CONTINUOUS LEARNING</sub>
+
+<br/><br/>
+
+<div align="center">
+
+<picture>
+<source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=karthikkb0580-cmd&amp;theme=github-dark&amp;mode=light"/>
+<img width="100%" src="https://www.gitskins.com/api/section/heatmap?username=karthikkb0580-cmd&amp;theme=github-dark&amp;mode=dark" alt="GitHub contribution activity"/>
+</picture>
+
+</div>
+
+---
+
+## 06 — Current Focus
+
+<table width="100%">
 <tr>
-<td align="center" width="33%">
+<td width="33%" align="center" valign="top">
 
-<h3>人工智能</h3>
+<img src="https://skillicons.dev/icons?i=pytorch&theme=dark" width="48"/>
 
-<b>Artificial Intelligence</b>
+<h3>Applied AI</h3>
 
-<p>Building intelligent and adaptive systems.</p>
-
-</td>
-<td align="center" width="33%">
-
-<h3>量子计算</h3>
-
-<b>Quantum Computing</b>
-
-<p>Exploring optimization beyond classical approaches.</p>
+<p>Developing practical machine learning applications and intelligent systems.</p>
 
 </td>
-<td align="center" width="33%">
+<td width="33%" align="center" valign="top">
 
-<h3>软件工程</h3>
+<img src="https://skillicons.dev/icons?i=fastapi&theme=dark" width="48"/>
 
-<b>Software Engineering</b>
+<h3>Software Systems</h3>
 
-<p>Designing reliable and scalable applications.</p>
+<p>Exploring reliable backend architecture, data engineering and automation.</p>
+
+</td>
+<td width="33%" align="center" valign="top">
+
+<img src="https://cdn.simpleicons.org/qiskit/8BAFFF" width="48"/>
+
+<h3>Quantum Research</h3>
+
+<p>Experimenting with classical and quantum optimization techniques.</p>
 
 </td>
 </tr>
 </table>
 
+---
+
 <div align="center">
+
+<h2>Engineering with purpose.</h2>
+
+<p><i>Learn continuously. Build thoughtfully. Improve relentlessly.</i></p>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=4000&pause=1500&color=8BAFFF&center=true&vCenter=true&width=500&lines=Intelligence.+Engineering.+Innovation.;Always+Learning.+Always+Building." alt="Closing message"/>
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:101510,50:B89B5E,100:101510&height=2"/>
+<sub>KARTHIK K B · AI & ML · SOFTWARE ENGINEERING</sub>
 
-<h3>第七章 · CHAPTER VII</h3>
-
-<h1>缘 — Connect</h1>
-
-<a href="https://github.com/karthikkb0580-cmd">
-<img src="https://img.shields.io/badge/GITHUB-101510?style=for-the-badge&logo=github&logoColor=D6B778"/>
-</a>
-
-<a href="https://github.com/karthikkb0580-cmd?tab=repositories">
-<img src="https://img.shields.io/badge/PROJECTS-101510?style=for-the-badge&logo=github&logoColor=D6B778"/>
-</a>
-
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:101510,50:B89B5E,100:101510&height=2"/>
-
-<h1>天命未尽</h1>
-
-<h3>DESTINY REMAINS UNWRITTEN</h3>
-
-<p><i>The road to mastery has no end.</i></p>
-
-<p>LEARN · BUILD · OPTIMIZE · EVOLVE</p>
-
-<img src="https://readme-typing-svg.demolab.com?font=Cinzel&size=16&duration=4000&pause=1500&color=B89B5E&center=true&vCenter=true&width=500&lines=The+Journey+Continues...;Beyond+Limits.+Beyond+Destiny." alt="Closing animation"/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080B09,50:252E25,100:B89B5E&height=140&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:172554,100:3B82F6&height=100&section=footer"/>
 
 </div>
