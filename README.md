@@ -2,7 +2,7 @@
 
 <table width="100%">
 <tr>
-<td width="64%" valign="middle">
+<td width="100%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · karthikkb0580-cmd</sub></p>
 <h1>Karthik K B</h1>
 <h2></h2>
@@ -22,7 +22,7 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Python · JavaScript · CSS</p></td>
+<td width="33%" valign="top"><h3>Role fit</h3><p>React · Python · JavaScript · CSS · RAG · Quadrant · Tensorflow · FishAudio .     </p></td>
 <td width="33%" valign="top"><h3>Public proof</h3><p>11 repositories · 1 stars</p></td>
 <td width="33%" valign="top"><h3>Momentum</h3><p>123 contributions · 33 active days</p></td>
 </tr>
