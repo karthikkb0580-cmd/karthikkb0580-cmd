@@ -1,248 +1,115 @@
 <div align="center">
-  
-  <!-- Animated Header -->
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Karthik K B&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=[Your role]%20at%20[Your company]&descAlign=50&descAlignY=51&descSize=16"/>
-  
-  <!-- Typing Animation -->
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&width=800&height=100&lines=just a guy who loves to travel;[Your motto]" alt="Typing Animation"/>
-  
+
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · karthikkb0580-cmd</sub></p>
+<h1>Karthik K B</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>Building useful software and sharing the work in public.</p>
+<p><strong>● Building and sharing work in public</strong></p>
+
+<p><a href="https://github.com/karthikkb0580-cmd">GitHub</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/269392037?u=bc4782d379eb48f0a03850c70db7d55bdac05591&amp;v=4" width="180" alt="Karthik K B GitHub avatar" />
+</td>
+</tr>
+</table>
 </div>
 
----
+<h2>What teams can evaluate quickly</h2>
 
-<div align="center">
-
-## 🎯 WHO AM I?
-
-<table>
+<table width="100%">
 <tr>
-<td>
-<img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="300">
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Python · JavaScript · CSS</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>11 repositories · 1 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>123 contributions · 33 active days</p></td>
+</tr>
+</table>
+
+<p><sub>Building useful software and sharing the work in public.</sub></p>
+
+<h2>Proof at a glance</h2>
+
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>11</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>1</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>123</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>4</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=karthikkb0580-cmd&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F269392037%3Fu%3Dbc4782d379eb48f0a03850c70db7d55bdac05591%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=karthikkb0580-cmd&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F269392037%3Fu%3Dbc4782d379eb48f0a03850c70db7d55bdac05591%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Karthik K B GitHub proof metrics" />
+</picture>
+</p>
+
+<h2>Selected work</h2>
+
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=karthikkb0580-cmd&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F269392037%3Fu%3Dbc4782d379eb48f0a03850c70db7d55bdac05591%26v%3D4&repos=karthikkb0580-cmd%2FQuant-CI%2Ckarthikkb0580-cmd%2Fkarthikkb0580-cmd%2Ckarthikkb0580-cmd%2FTONE_NUERON%2Ckarthikkb0580-cmd%2FAI-Intelligence-Pipeline&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=karthikkb0580-cmd&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F269392037%3Fu%3Dbc4782d379eb48f0a03850c70db7d55bdac05591%26v%3D4&repos=karthikkb0580-cmd%2FQuant-CI%2Ckarthikkb0580-cmd%2Fkarthikkb0580-cmd%2Ckarthikkb0580-cmd%2FTONE_NUERON%2Ckarthikkb0580-cmd%2FAI-Intelligence-Pipeline&v=recruiter-projects-1&mode=dark" width="100%" alt="Karthik K B selected projects" />
+</picture>
 </td>
-<td>
-
-```yaml
-name: Karthik K B
-located_in: India
-current_company: [Your company]
-current_role: [Your role]
-education: [Your education]
-website: [Your website]
-
-currently_learning: Just Interested about Quantum computers
-2024_goal: To Just f*cking live a good life
-hobbies: [Your hobbies]
-```
-
+<td width="42%" valign="top">
+<h3><a href="https://github.com/karthikkb0580-cmd/Quant-CI">Quant-CI</a></h3>
+<p>A selected public project.</p>
+<p><sub>Python · ⭐ 1 · 🍴 0</sub></p>
+<p><a href="https://github.com/karthikkb0580-cmd/Quant-CI">Read the repository →</a></p>
 </td>
 </tr>
 </table>
 
-</div>
-
----
-
-<div align="center">
-
-## 🚀 TECH STACK & TOOLS
-
-<img src="https://skillicons.dev/icons?i=[![My Skills](https://skillicons.dev/icons?i=vite,react,js,tailwindcss,ts,nodejs,python,express,django,fastapi,mysql,postgresql,supabase,docker,linux,githubactions,flutter,framer,scikitlearn,pandas,tensorflow,pytorch,numpy,github,vscode,postman,discord)](https://skillicons.dev)&perline=8" />
-
-<br/><br/>
-
-<!-- Programming Languages -->
-<img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="40"> **Languages I Speak:**
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=karthikkb0580-cmd&layout=compact&theme=tokyonight&hide_border=true&langs_count=10)
-
-</div>
-
----
-
-<div align="center">
-
-## 📊 GITHUB ANALYTICS
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=karthikkb0580-cmd&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
-<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=karthikkb0580-cmd&theme=tokyonight&hide_border=true"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=karthikkb0580-cmd&custom_title=Karthik K B's%20GitHub%20Activity%20Graph&bg_color=1a1b27&color=628fdb&line=628fdb&point=628fdb&area_color=628fdb&title_color=628fdb&area=true&hide_border=true" width="100%"/>
-
-</div>
-
----
-
-<div align="center">
-
-## 🏆 ACHIEVEMENTS & TROPHIES
-
-<img src="https://media.giphy.com/media/3oz8xtBx06mcZWoNJm/giphy.gif" width="40">
-
-<img src="https://github-profile-trophy.vercel.app/?username=karthikkb0580-cmd&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" width="100%"/>
-
-</div>
-
----
-
-<div align="center">
-
-## 💼 FEATURED PROJECTS
-
-<table>
+<table width="100%">
 <tr>
-<td width="50%">
-
-<img src="https://media.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif" width="100%"/>
-
-### 🎨 Quant-CI
-
-[Your projectDescription1]
-
-**Tech Stack:** `React,FastAPI,PostgreSQL`
-
-[![Live Demo](https://img.shields.io/badge/Live-Demo-success?style=for-the-badge&logo=netlify)]([Your projectLink1])
-[![Source Code](https://img.shields.io/badge/Source-Code-blue?style=for-the-badge&logo=github)]([Your projectRepo1])
-
-</td>
-<td width="50%">
-
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%"/>
-
-### 🚀 AI-Intelligence_pipeline
-
-[Your projectDescription2]
-
-**Tech Stack:** `FastAPI,PostgreSQL`
-
-[![Live Demo](https://img.shields.io/badge/Live-Demo-success?style=for-the-badge&logo=vercel)]([Your projectLink2])
-[![Source Code](https://img.shields.io/badge/Source-Code-blue?style=for-the-badge&logo=github)]([Your projectRepo2])
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-<img src="https://media.giphy.com/media/l46Cy1rHbQ92uuLXa/giphy.gif" width="100%"/>
-
-### 🔥 Sanjeevani-RAG
-
-[Your projectDescription3]
-
-**Tech Stack:** `quadrant,FastAPI`
-
-[![Live Demo](https://img.shields.io/badge/Live-Demo-success?style=for-the-badge&logo=heroku)]([Your projectLink3])
-[![Source Code](https://img.shields.io/badge/Source-Code-blue?style=for-the-badge&logo=github)]([Your projectRepo3])
-
-</td>
-<td width="50%">
-
-<img src="https://media.giphy.com/media/3oKIPnAiaMCws8nOsE/giphy.gif" width="100%"/>
-
-### ⚡ [Your projectName4]
-
-[Your projectDescription4]
-
-**Tech Stack:** `[Your projectStack4]`
-
-[![Live Demo](https://img.shields.io/badge/Live-Demo-success?style=for-the-badge&logo=firebase)]([Your projectLink4])
-[![Source Code](https://img.shields.io/badge/Source-Code-blue?style=for-the-badge&logo=github)]([Your projectRepo4])
-
-</td>
+<td width="33%" valign="top"><h3><a href="https://github.com/karthikkb0580-cmd/karthikkb0580-cmd">karthikkb0580-cmd</a></h3><p>A selected public project.</p><p><sub>Open source · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/karthikkb0580-cmd/TONE_NUERON">TONE_NUERON</a></h3><p>A selected public project.</p><p><sub>Python · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/karthikkb0580-cmd/AI-Intelligence-Pipeline">AI-Intelligence-Pipeline</a></h3><p>A selected public project.</p><p><sub>Python · ⭐ 0</sub></p></td>
 </tr>
 </table>
 
-</div>
+<h2>Technical toolkit</h2>
 
----
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=karthikkb0580-cmd&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F269392037%3Fu%3Dbc4782d379eb48f0a03850c70db7d55bdac05591%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=karthikkb0580-cmd&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F269392037%3Fu%3Dbc4782d379eb48f0a03850c70db7d55bdac05591%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Karthik K B technology stack" />
+</picture>
+</p>
 
-<div align="center">
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>Python</strong><br /><sub>65% of public code</sub></td>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>22% of public code</sub></td>
+<td width="20%" align="center"><strong>CSS</strong><br /><sub>9% of public code</sub></td>
+<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>3% of public code</sub></td>
+<td width="20%" align="center"><strong>Dockerfile</strong><br /><sub>0% of public code</sub></td>
+</tr>
+</table>
 
-## 🎯 CURRENT FOCUS
+<h2>Consistency signal</h2>
 
-<img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50">
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=karthikkb0580-cmd&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F269392037%3Fu%3Dbc4782d379eb48f0a03850c70db7d55bdac05591%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=karthikkb0580-cmd&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F269392037%3Fu%3Dbc4782d379eb48f0a03850c70db7d55bdac05591%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Karthik K B contribution activity" />
+</picture>
+</p>
 
-```mermaid
-graph LR
-    A[🔭 Currently Working On] --> B[[Your currentProjects]]
-    C[🌱 Learning] --> D[Just Interested about Quantum computers]
-    E[💬 Ask Me About] --> F[An Undergraduate Student]
-    G[⚡ Fun Fact] --> H[[Your funFact]]
-    
-    style A fill:#ff6b6b
-    style C fill:#4ecdc4
-    style E fill:#45b7d1
-    style G fill:#96ceb4
-```
+<hr />
 
-</div>
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/karthikkb0580-cmd">GitHub</a></td>
+</tr>
+</table>
 
----
-
-<div align="center">
-
-## 📈 CONTRIBUTION GRAPH
-
-<img src="https://raw.githubusercontent.com/karthikkb0580-cmd/karthikkb0580-cmd/output/snake.svg" alt="Snake animation" />
-
-</div>
-
----
-
-<div align="center">
-
-## 🌐 CONNECT WITH ME
-
-<img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="30">
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)]([Your website])
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/[Your linkedinUsername])
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/[Your twitterUsername])
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/[Your instagramUsername])
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/[Your youtubeChannel])
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:karthikkb0580@gmail.com)
-
-### 💬 Let's Talk About:
-- 🔥 Web Development & Modern Frameworks
-- 🤖 AI/ML & Data Science
-- 🎨 UI/UX Design Principles
-- 🚀 Startup Ideas & Innovation
-- 📚 Tech Books & Learning Resources
-
-</div>
-
----
-
-<div align="center">
-
-## 📊 WEEKLY DEVELOPMENT BREAKDOWN
-
-<!--START_SECTION:waka-->
-<!--END_SECTION:waka-->
-
-</div>
-
----
-
-<div align="center">
-
-## 🎵 SPOTIFY PLAYING
-
-[![spotify-github-profile](https://spotify-github-profile.vercel.app/api/spotify-playing)](https://spotify-github-profile.vercel.app/api/spotify-playing)
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=karthikkb0580-cmd&label=Profile%20Views&color=brightgreen&style=for-the-badge" />
-
-<img src="https://media.giphy.com/media/jpVnC65DmYeyRL4LHS/giphy.gif" width="20%">
-
-### Thanks for visiting! Have a great day! ✨
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=150&section=footer"/>
-
-</div>
+<p align="center"><sub>Karthik K B · recruiter-ready profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
