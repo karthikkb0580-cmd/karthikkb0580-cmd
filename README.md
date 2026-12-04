@@ -2,7 +2,7 @@
 
 <table width="100%">
 <tr>
-<td width="100%" valign="middle">
+<td width="65%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · karthikkb0580-cmd</sub></p>
 <h1>Karthik K B</h1>
 <h2></h2>
