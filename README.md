@@ -27,7 +27,7 @@
 <a href="https://www.instagram.com/karthikkb0580">
 <img src="https://img.shields.io/badge/Instagram-161B22?style=flat-square&logo=instagram&logoColor=8BAFFF" alt="Instagram"/>
 </a>
-<a href="https://YOUR_PORTFOLIO_URL">
+<a href="https://portfolio-fpck8g9oh-opkarthik2005-4252s-projects.vercel.app/">
 <img src="https://img.shields.io/badge/Portfolio-161B22?style=flat-square&logo=googlechrome&logoColor=8BAFFF" alt="Portfolio"/>
 </a>
 
